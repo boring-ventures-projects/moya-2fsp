@@ -1,0 +1,70 @@
+You are tasked with building a visually immersive and performance-optimized landing page using Next.js as the framework. This page must reflect cutting-edge frontend craftsmanship in structure, animation, responsiveness, and storytelling. You will use modern tools like React Three Fiber (for 3D), GSAP or Framer Motion (for animation), and Tailwind CSS (for styling). You will also incorporate best practices of AI-assisted coding and prompt engineering.
+
+Your job is to implement the following architecture and functionality from scratch:
+
+1. Project Setup:
+- Scaffold a Next.js 14 project using the App Router.
+- Integrate Tailwind CSS with a responsive design system and dark mode toggle.
+- Install and configure Framer Motion, GSAP, and @react-three/fiber with drei.
+- Enable dynamic imports and lazy loading for performance.
+
+2. Page Structure:
+- Define the following top-level sections using React Server Components when possible:
+  - Header with animated navigation and logo.
+  - Hero section with scroll-based animation and optional 3D object rendered via Three.js.
+  - Features or benefits section using staggered animation reveal per item.
+  - About or brand story section animated as user scrolls with parallax depth.
+  - CTA section with a button, animated background (gradient or canvas), and potential form.
+  - Footer with clean responsive layout and contact/social links.
+
+3. Animation & Interaction:
+- Use Framer Motion or GSAP ScrollTrigger to define scroll-based animation triggers, fade-ins, parallax movements, and 3D transitions.
+- Implement micro-interactions on hover, tap, scroll-start, or navigation clicks.
+- Add staggered motion variants to reveal elements sequentially with spring or ease-in-out transitions.
+- Optimize animations to use the GPU (use transform/opacity, avoid layout changes).
+
+4. 3D Integration:
+- If using Three.js or React Three Fiber:
+  - Add a canvas component and ensure it renders lazily after hydration.
+  - Optimize geometries and textures to minimize load time (glTF format preferred).
+  - Enable camera interaction only when needed, otherwise use scroll-based camera paths.
+  - Consider using Spline or Blender exports as preloadable scenes.
+
+5. Performance Optimization:
+- Use `next/image` for all images with lazy loading and responsive sizing.
+- Optimize all assets (images, videos, 3D) before including them in the public folder.
+- Implement code-splitting and dynamic imports for non-critical sections.
+- Use `Suspense` and `Loading` components for hydration experience.
+- Minify and tree-shake all unused JS/CSS.
+
+6. Storytelling Logic:
+- Guide the user through a progressive journey using scroll-choreographed sections.
+- Use animation and color transitions to highlight changes between story beats.
+- Avoid overwhelming animations — keep the flow subtle but elegant.
+- Ensure content hierarchy is clear and readable even with motion.
+
+7. Visual Design Guidance:
+- Base the color system on a combination of neutral backgrounds and strong brand-accented colors.
+- Use glassmorphism or gradient overlays sparingly for modern elegance.
+- Apply consistent padding, spacing, and grid alignment across breakpoints.
+- Make typography fluid and hierarchy-driven, using Tailwind font utilities.
+
+8. Responsiveness & Accessibility:
+- Ensure all animations and layouts work on mobile with fallback states where necessary.
+- All text should be selectable and readable, with sufficient contrast.
+- Implement ARIA tags for navigation, buttons, and landmarks.
+- Ensure all actions are keyboard-accessible.
+
+9. AI + Vibe Coding Workflow:
+- Begin each section by prompting yourself with clear intentions in plain English, then refine with detailed constraints.
+- Use AI-generated structure only as scaffolding — refactor for clarity, performance, and reusability.
+- Do not accept visual outputs blindly — test animation timing, load order, and scroll sync thoroughly.
+- After each major component, test it on multiple devices or via responsive dev tools.
+
+10. Finalization:
+- Run Lighthouse performance and accessibility audits, aim for 90+ score.
+- Compress and optimize the final deployment bundle.
+- Export the page using Vercel or similar platform with SSR/static generation as needed.
+- Version control with clear commit messages for each structural milestone.
+
+Keep the code modular, reusable, and scalable. Structure components with naming conventions that match the visual sections. Avoid magic numbers — use design tokens and Tailwind configuration when needed. If storytelling or brand mood needs to shift midway (e.g. dark/light emotion), adapt the visuals and animations with state-driven transitions. Your goal is to build not just a page, but an experience.
